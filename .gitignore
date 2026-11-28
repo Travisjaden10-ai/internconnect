@@ -1,0 +1,15 @@
+# Dependencies
+frontend/node_modules/
+
+# Build files
+frontend/dist/
+
+# Environment files
+.env
+
+# Editor files
+.vscode/
+
+# Operating system files
+.DS_Store
+Thumbs.db
