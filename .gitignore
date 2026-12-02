@@ -13,3 +13,5 @@ frontend/dist/
 # Operating system files
 .DS_Store
 Thumbs.db
+# Exclude uploaded student CVs
+/backend/uploads/
